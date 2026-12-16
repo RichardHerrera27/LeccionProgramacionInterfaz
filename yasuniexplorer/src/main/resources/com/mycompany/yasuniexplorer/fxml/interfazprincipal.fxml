@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="ec.edu.espoch.yasuniexplora.controlador.MenuPrincipalController"
+            prefWidth="1000.0"
+            prefHeight="650.0"
+            styleClass="main-root">
+
+    <top>
+        <HBox alignment="CENTER_LEFT"
+              spacing="12.0"
+              styleClass="top-bar">
+            <padding>
+                <Insets top="22" right="38"
+                        bottom="22" left="38"/>
+            </padding>
+
+            <VBox spacing="4">
+                <Label text="YASUNI EXPLORA"
+                       styleClass="brand-title"/>
+
+                <Label text="Sistema de gestión de recorridos turísticos"
+                       styleClass="brand-subtitle"/>
+            </VBox>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox alignment="CENTER"
+              spacing="24"
+              styleClass="content">
+
+            <VBox alignment="CENTER" spacing="8">
+                <Label text="Bienvenido"
+                       styleClass="welcome-title"/>
+
+                <Label text="¿Qué actividad deseas realizar?"
+                       styleClass="welcome-description"/>
+            </VBox>
+
+            <HBox alignment="CENTER" spacing="28">
+
+                <VBox alignment="CENTER"
+                      spacing="16"
+                      styleClass="action-card">
+
+                    <Label text="01"
+                           styleClass="card-number"/>
+
+                    <Label text="Grabar tour"
+                           styleClass="card-title"/>
+
+                    <Label text="Registrar un nuevo recorrido turístico."
+                           wrapText="true"
+                           maxWidth="230"
+                           styleClass="card-description"/>
+
+                    <Button text="GRABAR TOUR"
+                            fx:id="btnGrabarTour"
+                            onAction="#grabarTour"
+                            styleClass="primary-button"/>
+                </VBox>
+
+                <VBox alignment="CENTER"
+                      spacing="16"
+                      styleClass="action-card">
+
+                    <Label text="02"
+                           styleClass="card-number"/>
+
+                    <Label text="Ver tours"
+                           styleClass="card-title"/>
+
+                    <Label text="Consultar los recorridos registrados."
+                           wrapText="true"
+                           maxWidth="230"
+                           styleClass="card-description"/>
+
+                    <Button text="VER TOURS"
+                            fx:id="btnVerTour"
+                            onAction="#verTour"
+                            styleClass="secondary-button"/>
+                </VBox>
+
+            </HBox>
+        </VBox>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER"
+              styleClass="footer">
+            <padding>
+                <Insets top="14" right="20"
+                        bottom="14" left="20"/>
+            </padding>
+
+            <Label text="YasuniExplora • Gestión de tours y senderos"
+                   styleClass="footer-text"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>
